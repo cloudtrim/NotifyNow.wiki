@@ -12,14 +12,14 @@
 
 ### 1. Project Setup and Configuration
 
-**Developer 1:**
+**Bhumika :**
 - **Task:** Set up the Django project and configure MySQL database
   - Create the Django project structure
   - Configure the MySQL database in `settings.py`
   - Apply initial migrations and create a superuser
   - Commit the initial setup to the repository
 
-**Developer 2:**
+**Samruddhi :**
 - **Task:** Set up Celery and Redis for background task management
   - Install and configure Celery and Redis
   - Integrate Celery with Django
@@ -28,7 +28,7 @@
 
 ### 2. User Authentication and Management
 
-**Developer 3:**
+**Atharv :**
 - **Task:** Implement user authentication
   - Create a custom user model if necessary
   - Set up user registration, login, and logout views
@@ -36,7 +36,7 @@
   - Integrate Django's built-in authentication system
   - Test the authentication flow
 
-**Developer 4:**
+**Omkar :**
 - **Task:** User management and profile
   - Create user profile model and views
   - Set up a profile page for users to view and edit their information
@@ -45,25 +45,25 @@
 
 ### 3. Reminder Functionality
 
-**Developer 1:**
+**Atharv :**
 - **Task:** Develop models and forms for reminders
   - Create the `Reminder` model with fields: `user`, `message`, `schedule_date`, `delivery_method`, and `status`
   - Develop forms for creating and updating reminders
   - Write unit tests for the `Reminder` model
 
-**Developer 2:**
+**Bhumika :**
 - **Task:** Create views for reminders
   - Develop views for creating, viewing, updating, and deleting reminders
   - Implement the logic for handling form submissions and saving reminders to the database
   - Write tests for the reminder views
 
-**Developer 3:**
+**Omkar :**
 - **Task:** Develop reminder templates
   - Create templates for creating and viewing reminders
   - Ensure templates are user-friendly and styled appropriately
   - Integrate templates with views to display reminder data
 
-**Developer 4:**
+**Samruddhi :**
 - **Task:** Implement list and detail views for reminders
   - Create a view to list all reminders for the logged-in user
   - Develop a detail view for individual reminders
