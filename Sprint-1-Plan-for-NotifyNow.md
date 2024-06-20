@@ -1,6 +1,6 @@
 # Sprint 1 Plan for NotifyNow
 
-### Duration: 2 Weeks Start date : 2024-06-20 to End date 2024-07-0
+### Duration: 2 Weeks Start date : 2024-06-20 to End date 2024-07-04
 
 ## Goals:
 - Set up the initial project structure
