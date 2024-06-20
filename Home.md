@@ -2,9 +2,8 @@ Welcome to the NotifyNow wiki!
 
 # UI Description
 
-![WhatsApp Image 2024-06-20 at 17 48 22](https://github.com/cloudtrim/NotifyNow/assets/135184288/9e085df7-69cc-48f0-8fd4-1fe5143691ae)
-![WhatsApp Image 2024-06-20 at 17 48 23](https://github.com/cloudtrim/NotifyNow/assets/135184288/f0693dbb-ce39-4f76-b52a-923f02ccfa85)
-
+![WhatsApp Image 2024-06-20 at 19 11 22 (1)](https://github.com/cloudtrim/NotifyNow/assets/135184288/8d08ee9e-efd0-4a1a-9c67-c151a254ca48)
+![WhatsApp Image 2024-06-20 at 19 11 22](https://github.com/cloudtrim/NotifyNow/assets/135184288/b4a78630-4778-4334-beca-3afab39f7359)
 
 # 1. Login Page
 
