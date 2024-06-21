@@ -14,7 +14,10 @@
 
 **Bhumika :**
 - **Task:** Set up the Django project and configure MySQL database
+install MySQL workbench software on dev VM. 
+
   - Create the Django project structure
+<pavan>  
   - Configure the MySQL database in `settings.py`
   - Apply initial migrations and create a superuser
   - Commit the initial setup to the repository
