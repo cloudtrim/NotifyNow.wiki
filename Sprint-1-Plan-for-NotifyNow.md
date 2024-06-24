@@ -10,6 +10,11 @@
 
 ## Task Breakdown:
 
+### Primary Tasks:
+
+**Bhumika & Samruddhi :**
+- Complete the html/css tutorials.
+
 ### 1. Project Setup and Configuration
 
 **Bhumika :**
