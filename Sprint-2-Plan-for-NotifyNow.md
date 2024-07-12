@@ -4,7 +4,7 @@
 * Modify the client page.
 * Develop the proper functionality for templates.
 * Testing of whole code.
-* Deploy the project on SES.
+* Deploy the project using SES.
 
 
 ## Tasks:
